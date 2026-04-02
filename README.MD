@@ -9,3 +9,10 @@
 
 ## EJECUCION DE LA APLICACION 
 !['ejecucion de la aplicacion'](./DOCS/run.png)
+
+## CREACION DE PRIMERA APLICACION 
+!['creacion de primera  aplicacion'](./DOCS/first_app.png)
+
+
+## ADMINISTRADOR DE ENTIDADES
+!['administracion de entidades'](./DOCS/admin.png)
