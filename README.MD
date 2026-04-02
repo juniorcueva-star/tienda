@@ -16,3 +16,11 @@
 
 ## ADMINISTRADOR DE ENTIDADES
 !['administracion de entidades'](./DOCS/admin.png)
+
+
+## ADMINISTRADOR DE PRODUCTOS
+!['administrador de productos '](./DOCS/admin2.png)
+
+
+## FRONT DE PRODUSCTOS
+!['front de productos'](./DOCS/lista.png)
