@@ -1,4 +1,11 @@
 # JUNIOR JAIME  CUEVA FABIAN 
 
+
 ## CREACION DEL REPOSITORIO
 !['imagen de mi repositorio'](./DOCS/a1-repositorio.png)
+
+## PRESENTACION DEL AMBIENTE DE DESARROLLO
+!['PREPARACION DEL AMBIENTE DE DESARROLLO'](./DOCS/a2_enviroment.png)
+
+## EJECUCION DE LA APLICACION 
+!['ejecucion de la aplicacion'](./DOCS/run.png)
